@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAZARENO BIOGRAPHY</title>
+    <style>
+        /* Modern 2026 Reset and Variables */
+        :root {
+            --bg-beige: rgb(245, 245, 221);
+            --accent-blue: #2563eb;
+            --hover-purple: rgb(173, 82, 209);
+            --text-dark: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--bg-beige);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white; /* Card effect for GitHub feel */
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        
+        h1, h2, h5, img, .section-box, .github-link {
+            transition: all 0.3s ease;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-blue);
+            display: inline-block;
+            width: 100%;
+        }
+
+        h2, h4, h5 {
+            color: var(--text-dark);
+            border-left: 5px solid var(--accent-blue);
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+
+       
+        .section-box {
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .section-box:hover {
+            background-color: rgba(0, 0, 0, 0.02);
+        }
+
+        p {
+            text-align: justify;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 12px;
+            max-width: 100%;
+            height: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #eee;
+            margin: 20px 0;
+        }
+
+       
+        .github-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 25px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .github-link:hover {
+            background-color: var(--hover-purple);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>NAZARENO BIOGRAPHY</h1>
+        </header>
+
+        <section class="section-box">
+            <h2>Introduction</h2>
+            <p>Welcome to my biography page. This section introduces who I am and my journey.</p>
+            <!-- Tip: Ensure profile-picture.jpg is in the same folder on GitHub -->
+            <img src="c:\Users\Student\Downloads\les.jfif" alt="Nazareno's Profile Picture">
+        </section>
+
+        <hr>
+
+        <section class="section-box">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Watching Dramas</li>
+                <li>Reading Comics</li>
+                <li>Playing Online Games</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="section-box">
+            <h2>Daily Routine</h2>
+            <ol>
+                <li>Wake up at 6:30 AM</li>
+                <li>Exercise for 30 minutes</li>
+                <li>Have breakfast</li>
+                <li>Attend classes or work on assignments</li>
+                <li>Continue with studies or projects</li>
+                <li>Have dinner at 7:00 PM</li>
+                <li>Apply skincare</li>
+                <li>Go to bed by 10:00 PM</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section class="section-box">
+            <h2>Contact Information</h2>
+            <p>You can find my GitHub and projects through the link below!</p>
+            <!-- Direct link to your profile added here -->
+            <a href="https://github.com/Ervie123" class="github-link" target="_blank">View Ervie123 on GitHub</a>
+        </section>
+    </div>
+
+</body>
+</html>
